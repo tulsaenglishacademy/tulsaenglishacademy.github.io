@@ -27,7 +27,7 @@ const questions=[
 {level:"A2",skill:"Reading",prompt:"What time should Javier arrive this week?",instruction:"Read the paragraph and choose one correct answer.",type:"single",passage:"Javier works at a warehouse. His normal shift begins at 8:00 a.m., but this week his supervisor asked him to arrive thirty minutes earlier because the company is very busy.",options:["7:00","7:30","8:00","8:30"],answer:[1]},
 
 {level:"B1",skill:"Grammar",prompt:"Before I bought a car, I _____ the bus to work every day.",instruction:"Choose one correct answer.",type:"single",options:["used to take","use to took","used to taking","use take"],answer:[0]},
-{level:"B1",skill:"Grammar",prompt:"I _____ at this company for six years.",instruction:"Choose one correct answer.",type:"single",options:["work","worked","have worked","am working"],answer:[2]},
+{level:"B1",skill:"Grammar",prompt:"I still work at this company. I _____ here for six years.",instruction:"Choose one correct answer.",type:"single",options:["work","worked","have worked","am working"],answer:[2]},
 {level:"B1",skill:"Listening",prompt:"Why does the speaker prefer the current job?",instruction:"Listen and choose one correct answer.",type:"single",listen:"I liked my old job because the schedule was flexible, but my current job pays much better. If I had to choose, I'd probably stay where I am now.",options:["The schedule is better.","It is closer to home.","It pays more.","The work is easier."],answer:[2]},
 {level:"B1",skill:"Vocabulary",prompt:"After waiting two hours for the doctor, Carlos became very frustrated. Which TWO words are closest in meaning to “frustrated”?",instruction:"Choose two correct answers.",type:"multi",options:["annoyed","irritated","excited","relaxed"],answer:[0,1]},
 {level:"B1",skill:"Practical English",prompt:"Customer: “May I speak to Ms. Torres?” Receptionist: “She's in a meeting right now. May I take your number and ask her to _____?”",instruction:"Choose one correct answer.",type:"single",options:["call you back","call back you","return you","phone back to"],answer:[0]},
@@ -35,6 +35,8 @@ const questions=[
 {level:"B1",skill:"Grammar",prompt:"If I _____ enough time after work, I _____ to the gym.",instruction:"Choose one correct answer.",type:"single",options:["have / will go","will have / go","had / will go","have / went"],answer:[0]},
 
 ];
+
+document.getElementById("questionCount").textContent = questions.length + " Questions";
 
 let current=0, answers=Array(questions.length).fill(null), student={};
 

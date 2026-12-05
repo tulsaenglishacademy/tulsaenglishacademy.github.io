@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo presentarte · A1 | Tulsa English Academy</title>
+<style>
+body { margin: 0; background: #f5f2fc; color: #231b42; font: 1.1rem/1.6 system-ui, sans-serif; }
+main { max-width: 44rem; margin: auto; padding: 1.5rem; }
+section { background: white; padding: 1.25rem; margin-block: 1rem; border-radius: 1rem; }
+h1, h2 { line-height: 1.2; }
+a { color: #492f9d; }
+button { font: inherit; color: white; background: #492f9d; border: 0; border-radius: .5rem; padding: .55rem .9rem; cursor: pointer; }
+summary { cursor: pointer; }
+</style>
+</head>
+<body>
+<main>
+<a href="../">Volver a Tulsa English Academy</a>
+<h1>Cómo presentarte en inglés</h1>
+<p>A1 · Al terminar, podrás decir tu nombre y hacer dos preguntas al conocer a alguien.</p>
+<section>
+<h2>Escucha y repite</h2>
+<p>Escucha el diálogo y repítelo en voz alta. Luego lee la traducción.</p>
+<button id="listen" type="button" hidden>Escuchar el diálogo</button>
+<p id="audio-status" role="status"></p>
+<div lang="en" id="dialogue">
+<p>Hi, I’m Ana. What’s your name?</p>
+<p>I’m Luis. Nice to meet you.</p>
+<p>Nice to meet you, too. Where are you from?</p>
+<p>I’m from Mexico. How about you?</p>
+<p>I’m from Venezuela. I live in Tulsa now.</p>
+</div>
+<details><summary>Ver la traducción</summary>
+<p>Hola, soy Ana. ¿Cómo te llamas?<br>Soy Luis. Mucho gusto.<br>Igualmente. ¿De dónde eres?<br>Soy de México. ¿Y tú?<br>Soy de Venezuela. Ahora vivo en Tulsa.</p>
+</details>
+</section>
+<section>
+<h2>Practica con tus datos</h2>
+<ul lang="en"><li>Hi, I’m _____.</li><li>I’m from _____.</li><li>I live in _____.</li></ul>
+<p>Usa <span lang="en">I’m from</span> para decir de dónde eres y <span lang="en">I live in</span> para decir dónde vives.</p>
+</section>
+<section>
+<h2>Presenta y pregunta</h2>
+<p>Imagina que conoces a alguien en tu primer día de clase o de trabajo. Saluda, di tu nombre y haz dos preguntas. En parejas, cambien de turno. Si practicas a solas, responde por las dos personas.</p>
+<details><summary>Ver las preguntas modelo</summary><p lang="en">What’s your name?<br>Where are you from?</p></details>
+<p>Para terminar, repite la conversación sin leer. Mañana, vuelve a probar con otra persona o con datos diferentes.</p>
+</section>
+<p><a href="../english-vs-spanish/">Sigue practicando con English vs. Spanish</a></p>
+</main>
+<script>
+const listen = document.getElementById("listen");
+const status = document.getElementById("audio-status");
+if ("speechSynthesis" in window && "SpeechSynthesisUtterance" in window) {
+  listen.hidden = false;
+  listen.addEventListener("click", () => {
+    status.textContent = "";
+    window.speechSynthesis.cancel();
+    const model = new SpeechSynthesisUtterance(document.getElementById("dialogue").innerText);
+    model.lang = "en-US";
+    model.rate = 0.85;
+    model.onerror = (event) => {
+      if (event.error !== "canceled" && event.error !== "interrupted") {
+        status.textContent = "El audio no está disponible. Puedes leer el diálogo en voz alta.";
+      }
+    };
+    window.speechSynthesis.speak(model);
+  });
+} else {
+  status.textContent = "Puedes leer el diálogo en voz alta.";
+}
+</script>
+</body>
+</html>
