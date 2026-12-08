@@ -4,7 +4,7 @@
 <style>
 :root{--bg:#101c31;--ink:#15243b;--muted:#54647a;--paper:#fffdf9;--teal:#087e79;--yellow:#ffcf69;--line:#dce3e9;--green:#167247;--red:#a6383d}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0,#274c61 0,transparent 48%),var(--bg);font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#fff;min-height:100vh}button,select{font:inherit}button{cursor:pointer;touch-action:manipulation}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #e6a51e;outline-offset:3px}button:disabled{cursor:default;opacity:.45}.shell{max-width:1000px;margin:auto;padding:26px 20px 50px}.eyebrow{letter-spacing:.15em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:#a6e2db}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}h1{font-size:clamp(2.1rem,6vw,4rem);margin:6px 0;line-height:1;letter-spacing:-.055em}h1 span{color:var(--yellow)}.sub{color:#d1e0ee;line-height:1.5;margin:10px 0 20px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.ghost{border:1px solid #638096;background:#1b334b;color:#fff;border-radius:12px;padding:10px 14px;font-weight:650}.ghost:hover{background:#31516b}select.ghost{max-width:100%}.progress{display:flex;align-items:center;gap:12px;color:#d7e5ee;font-size:.85rem;font-weight:700;margin:18px 0 10px}.track{height:7px;background:#385065;border-radius:12px;flex:1;overflow:hidden}.track span{height:100%;background:var(--yellow);display:block;transition:width .2s}.card{background:var(--paper);color:var(--ink);border-radius:24px;box-shadow:0 20px 45px #0004;overflow:hidden;padding:clamp(20px,4vw,38px)}.meta{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}.category{font-size:.8rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--teal);background:#e4f4ef;border-radius:30px;padding:8px 12px}.small{font-size:.85rem;color:var(--muted)}.sentence{font-size:clamp(1.55rem,4.3vw,2.55rem);font-weight:750;line-height:1.27;letter-spacing:-.025em;margin:25px 0 18px;overflow-wrap:anywhere}.blank{display:inline;color:var(--teal);border-bottom:3px solid var(--teal);padding:0 4px}.cue{font-size:.92rem;line-height:1.5;background:#eef2f5;border-radius:10px;padding:10px 13px;margin:0 0 22px;color:#41536a}.step{display:flex;align-items:center;gap:9px;font-weight:800;font-size:1.04rem;margin:18px 0 9px}.num{border-radius:50%;display:grid;place-items:center;width:28px;height:28px;background:var(--ink);color:#fff;font-size:.85rem;flex-shrink:0}.es{font-weight:400;color:var(--muted);font-size:.9rem;display:block;line-height:1.4}.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.choice{display:flex;flex-direction:column;gap:4px;text-align:left;border:2px solid var(--line);border-radius:13px;background:white;color:var(--ink);padding:16px 12px;min-height:62px;font-weight:750;font-size:clamp(1rem,2.2vw,1.25rem);line-height:1.25;overflow-wrap:anywhere}.choice:hover:not(:disabled){border-color:var(--teal)}.choice.selected{border-color:var(--teal);background:#e5f5f0;box-shadow:0 0 0 1px var(--teal)}.letter{font-size:.7rem;letter-spacing:.12em;color:var(--muted)}.truths{display:grid;grid-template-columns:1fr 1fr;gap:10px}.truths .choice{align-items:center;justify-content:center;text-align:center}.actions{display:flex;gap:10px;margin-top:22px;align-items:center;flex-wrap:wrap}.primary{border:0;background:var(--teal);color:white;border-radius:13px;font-size:1.02rem;font-weight:800;padding:16px 24px;flex:1;min-width:140px}.primary:hover:not(:disabled){background:#056a65}.secondary{border:1px solid #cbd5df;background:white;color:var(--ink);border-radius:13px;padding:15px 17px;font-weight:700}.feedback{border-top:1px solid var(--line);margin-top:24px;padding-top:18px}.result{padding:13px 15px;border-radius:11px;background:#eef3f7;margin:10px 0;line-height:1.5}.result h3{font-size:1rem;margin:0 0 4px}.result p{margin:5px 0}.good{border-left:5px solid var(--green)}.bad{border-left:5px solid var(--red)}.good h3{color:var(--green)}.bad h3{color:var(--red)}.correctSentence{font-size:1.25rem;font-weight:800;line-height:1.4;margin:0 0 8px}.talk{background:#fff0c9;color:#4d3b13;border-radius:12px;padding:14px 16px;margin-top:15px;line-height:1.5}.talk .es{color:#6a532a}.source{font-size:.82rem;color:var(--teal);display:inline-block;margin-top:12px;overflow-wrap:anywhere}
 a{color:#a6e2db}.top a{font-size:.92rem}.sub small{display:block}h2{font-size:clamp(1.7rem,4vw,2.5rem);margin:.2em 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}.grid .choice{min-height:86px}.mode{margin-bottom:20px}.mode [aria-pressed="true"]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}.groups{display:grid;gap:10px;margin:20px 0}.group{background:#eef3f7;border-radius:12px;padding:14px}.group h3{margin:0 0 9px;font-size:1.05rem}.word{padding:10px 14px;margin:3px;border:1px solid #b8cbd4;border-radius:10px;background:white;color:var(--ink);font-weight:750}.word:hover,.secondary:hover{background:#e5f5f0}.audio{background:var(--teal);color:white;border:0;font-size:1.08rem}.audio:hover{background:#056a65}.prompt{font-size:clamp(1.5rem,4vw,2.3rem);margin:18px 0 4px}.opts{grid-template-columns:repeat(auto-fit,minmax(min(100%,135px),1fr));margin:16px 0}.choice.correct{border-color:var(--green);background:#e4f4e9}.choice.incorrect{border-color:var(--red);background:#fcebea}.choice:disabled{opacity:1}.footer{color:#cedde8;margin-top:25px;font-size:.9rem}.footer a{display:inline-block;margin:6px 14px 0 0}.status{min-height:1.5em;color:var(--red);font-size:.9rem}.es{margin-top:3px}.toolbar .ghost{flex-shrink:0}
-</style></head><body>
+.guided{background:#e4f4ef}.guided p{margin:10px 0}.guided p:empty{display:none}.modelSentence{font-size:clamp(1.2rem,3vw,1.55rem);font-weight:800}#repeatCue{font-weight:750;color:var(--teal)}</style></head><body>
 <main class="shell">
 <div class="top"><span class="eyebrow">Tulsa English Academy</span><a href="../">Academy home / Inicio</a></div>
 <h1>Sound <span>Check</span></h1>
@@ -486,6 +486,7 @@ let position = 0;
 let tally = 0;
 let listening = false;
 let utterance;
+const modelSentences = ["Look at the cat.","The water is cold.","Is it for sale?","I walked to work.","Put the books in the boxes.","The station is on the left.","Please say it out loud.","Take a sip of water.","Sit in this chair.","Thank you for your help.","She drives a van.","The joke made me laugh.","Please take a seat.","The grass is wet.","The air is cold.","The hotel is on the left."];
 const speech = window.speechSynthesis;
 speech?.getVoices();
 
@@ -498,32 +499,56 @@ function shuffle(items) {
   return copy;
 }
 
-function speak(word, rate = 1) {
+function chooseVoice(voices) {
+  const english = voices.filter(voice => /^en(?:[-_]|$)/i.test(voice.lang));
+  const american = english.filter(voice => /^en[-_]US$/i.test(voice.lang));
+  const isNatural = voice => /natural|neural|enhanced|premium|studio/i.test(voice.name);
+  return american.find(isNatural)
+    || american.find(voice => /google/i.test(voice.name))
+    || american.find(voice => voice.localService === false)
+    || american.find(voice => /\b(?:samantha|ava|allison|tom)\b/i.test(voice.name))
+    || english.find(isNatural)
+    || american[0]
+    || english[0];
+}
+
+function stopSpeech() {
+  utterance = null;
+  speech?.cancel();
+}
+
+function speak(phrase, rate = 1, onComplete) {
   const status = $("audioStatus");
   if (!speech || !window.SpeechSynthesisUtterance) {
     status.textContent = "Audio unavailable / Audio no disponible";
     return;
   }
-  speech.cancel();
-  const voices = speech.getVoices().filter(voice => /^en[-_]US$/i.test(voice.lang));
-  const voice = voices.find(voice => /\\bmark\\b/i.test(voice.name + " " + voice.voiceURI))
-    || voices.find(voice => /natural|neural|enhanced|premium/i.test(voice.name))
-    || voices[0];
-  utterance = new SpeechSynthesisUtterance(word);
-  utterance.lang = "en-US";
-  if (voice) utterance.voice = voice;
-  utterance.rate = rate;
-  utterance.onerror = event => {
+  stopSpeech();
+  const voice = chooseVoice(speech.getVoices());
+  const sample = new SpeechSynthesisUtterance(phrase);
+  utterance = sample;
+  sample.lang = voice?.lang || "en-US";
+  if (voice) sample.voice = voice;
+  sample.rate = rate;
+  sample.onend = () => {
+    if (utterance !== sample) return;
+    utterance = null;
+    status.textContent = "";
+    onComplete?.();
+  };
+  sample.onerror = event => {
+    if (utterance !== sample) return;
+    utterance = null;
     if (!["canceled", "interrupted"].includes(event.error)) {
       status.textContent = "Audio unavailable. Try again. / Audio no disponible. Intenta de nuevo.";
     }
   };
   status.textContent = "";
-  speech.speak(utterance);
+  speech.speak(sample);
 }
 
 function setMode(next) {
-  speech?.cancel();
+  stopSpeech();
   mode = next;
   for (const name of ["topics", "learn", "play"]) $(name).setAttribute("aria-pressed", mode === name);
   if (mode === "play") {
@@ -554,6 +579,16 @@ function drawLesson() {
   view.innerHTML = `<h2 tabindex="-1">${title}</h2><p class="es" lang="es">${es}</p>
     <p>${tip}<span class="es" lang="es">${tipEs}</span></p>
     <div class="groups">${groups.map(({label,words}) => `<div class="group"><h3>${label}</h3>${words.map(word => `<button class="word" data-word="${word}" aria-label="Listen to ${word}">▶ ${word}</button>`).join("")}</div>`).join("")}</div>
+    <section class="group guided" aria-labelledby="modelTitle">
+      <h3 id="modelTitle">Listen and repeat <span class="es" lang="es">Escucha y repite</span></h3>
+      <p class="modelSentence">${modelSentences[selected]}</p>
+      <button class="word audio" id="model">▶ Sentence / Oración</button>
+      <button class="word" id="modelClear">▶ Clear and slow / Claro y pausado</button>
+      <p>Listen first. Pause, then say the sentence and copy the stressed syllables.
+        <span class="es" lang="es">Escucha primero. Haz una pausa, repite la oración e imita las sílabas acentuadas.</span>
+      </p>
+      <p id="repeatCue" role="status"></p>
+    </section>
     <div class="talk">${selected === 3
       ? 'Tell a partner three things you did yesterday. <span class="es" lang="es">Cuéntale a tu compañero tres cosas que hiciste ayer.</span>'
       : 'Say one example. Ask your partner to point to the word they heard. <span class="es" lang="es">Di un ejemplo y pídele a tu compañero que señale la palabra que escuchó.</span>'}</div>
@@ -562,6 +597,14 @@ function drawLesson() {
   view.querySelectorAll("[data-word]").forEach(button => {
     button.onclick = () => speak(button.dataset.word);
   });
+  function playModel(rate) {
+    $("repeatCue").textContent = "";
+    speak(modelSentences[selected], rate, () => {
+      $("repeatCue").textContent = "Your turn. Say it aloud. / Tu turno. Dilo en voz alta.";
+    });
+  }
+  $("model").onclick = () => playModel(1);
+  $("modelClear").onclick = () => playModel(.84);
   $("start").onclick = () => setMode("play");
 }
 
@@ -601,14 +644,15 @@ function drawQuestion() {
     };
   });
   function listen(rate) {
-    speak(item.word, rate);
-    if (!listening && !$("result").textContent) options.forEach(button => { button.disabled = false; });
-    listening = true;
+    speak(item.word, rate, () => {
+      if (!listening && !$("result").textContent) options.forEach(button => { button.disabled = false; });
+      listening = true;
+    });
   }
   $("listen").onclick = () => listen(1);
   $("slow").onclick = () => listen(.78);
   $("next").onclick = () => {
-    speech?.cancel();
+    stopSpeech();
     position++;
     drawQuestion();
     view.querySelector("h2").focus({preventScroll:true});
