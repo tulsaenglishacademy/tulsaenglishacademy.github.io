@@ -34,7 +34,7 @@ a{text-decoration:none;color:inherit}.shell{width:min(100% - 28px,980px);margin:
 <section class="hero"><div class="shell">
 <h1>English Placement Test</h1>
 <p>Find your estimated English level and the best starting point for your studies.<span class="es">Descubre tu nivel estimado de inglés y el mejor punto de inicio para tus estudios.</span></p>
-<div class="hero-badges"><span>30 Questions</span><span>A1 • A2 • B1</span><span>Listening Included</span><span>About 15–20 Minutes</span></div>
+<div class="hero-badges"><span id="questionCount"></span><span>A1 • A2 • B1</span><span>Listening Included</span><span>About 15–20 Minutes</span></div>
 </div></section>
 
 <main class="main"><div class="shell">
@@ -55,7 +55,7 @@ a{text-decoration:none;color:inherit}.shell{width:min(100% - 28px,980px);margin:
 
 <section id="testArea" class="hidden">
 <div class="test-top">
-<div class="progress-wrap"><div class="progress-track"><div id="progressBar" class="progress-bar"></div></div><div class="progress-copy"><span id="progressText">Question 1 of 40</span><span id="answeredText">0 answered</span></div></div>
+<div class="progress-wrap"><div class="progress-track"><div id="progressBar" class="progress-bar"></div></div><div class="progress-copy"><span id="progressText"></span><span id="answeredText">0 answered</span></div></div>
 </div>
 <div id="questionCard" class="question-card"></div>
 <div class="nav">
@@ -72,9 +72,9 @@ a{text-decoration:none;color:inherit}.shell{width:min(100% - 28px,980px);margin:
 <h3 id="recommendation"></h3>
 <p id="resultExplanation" class="sub"></p>
 <div class="score-grid">
-<div class="score-box">A1<strong id="a1Score">0/12</strong></div>
-<div class="score-box">A2<strong id="a2Score">0/14</strong></div>
-<div class="score-box">B1<strong id="b1Score">0/14</strong></div>
+<div class="score-box">A1<strong id="a1Score"></strong></div>
+<div class="score-box">A2<strong id="a2Score"></strong></div>
+<div class="score-box">B1<strong id="b1Score"></strong></div>
 </div>
 <h3>Skill Snapshot</h3>
 <div id="skillList" class="skill-list"></div>
@@ -88,6 +88,6 @@ a{text-decoration:none;color:inherit}.shell{width:min(100% - 28px,980px);margin:
 
 <footer class="footer"><div class="shell footer-inner"><img class="footer-logo" src="tulsa-logo-white-clean.svg?v=20260921-test" alt="Tulsa English Academy"><div>Tulsa, Oklahoma</div></div></footer>
 
-<script src="placement-test.js?v=20260921-6" defer></script>
+<script src="placement-test.js?v=20261205" defer></script>
 
 </body></html>
